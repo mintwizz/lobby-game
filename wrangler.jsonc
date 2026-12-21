@@ -1,0 +1,18 @@
+{
+  "name": "lobby-game",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "durable_objects": {
+    "bindings": [
+      { "name": "LOBBY", "class_name": "Lobby" },
+      { "name": "AUTH", "class_name": "Auth" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["Lobby"] },
+    { "tag": "v2", "new_sqlite_classes": ["Auth"] },
+    { "tag": "v3" }, { "tag": "v4" }, { "tag": "v5" },
+    { "tag": "v6" }, { "tag": "v7" }
+  ],
+  "observability": { "enabled": true }
+}
